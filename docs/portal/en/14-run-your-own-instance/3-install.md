@@ -419,7 +419,7 @@ These defaults apply when you install Monica yourself. Your hosting provider may
 ## Next steps
 
 - @doc(admin.first-administrator) to open the admin space.
-- @doc(hosting.configuration) for every setting and its default.
+- @doc(hosting.configuration#email) for every setting and its default.
 - @doc(admin.flags) to switch on the capabilities that are still being built.
 
 ## Check a release archive
